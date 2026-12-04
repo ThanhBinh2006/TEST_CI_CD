@@ -37,7 +37,7 @@ def create_app(store: TaskStore | None = None, *, seed_demo: bool = True) -> Fas
     def health() -> HealthResponse:
         """Return application health and deployment metadata."""
         return HealthResponse(
-            status="broken",
+            status="ok",
             app="TaskFlow",
             version=getenv("APP_VERSION", "1.0.0"),
             environment=getenv("APP_ENV", "development"),
